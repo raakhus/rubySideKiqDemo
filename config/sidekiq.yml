@@ -1,0 +1,4 @@
+:concurrency: 5
+:queues:
+  - [items, 5]
+  - [maintenance, 1]
