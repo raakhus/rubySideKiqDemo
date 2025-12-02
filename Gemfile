@@ -43,4 +43,4 @@ end
 
 
 # Background jobs
-gem 'sidekiq', '~> 7'
+gem 'sidekiq', '~> 8'
